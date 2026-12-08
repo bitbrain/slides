@@ -1,0 +1,8 @@
+BoldPixels, version 1.6
+Copyright YukiPixels 2024
+
+A charming free pixel font for your personal and commercial projects.
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/deed.en
+
+Used by Mutagen (github.com/bitbrain/mutagen).

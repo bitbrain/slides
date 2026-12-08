@@ -1,0 +1,327 @@
+/* mutagen.css */
+/* @theme mutagen */
+
+@import 'gaia';
+
+@font-face {
+  font-family: 'BoldPixels';
+  src: url('assets/fonts/BoldPixels.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Jersey15';
+  src: url('assets/fonts/Jersey15-Regular.ttf') format('truetype');
+}
+
+section {
+  font-family: 'Jersey15', sans-serif;
+  --color-background: #32313b;
+  background-color: #32313b;
+  background-image: none;
+  color: #ffffff;
+  font-size: 54px;
+  letter-spacing: 0;
+  -webkit-font-smoothing: none;
+}
+
+h1, h2 {
+  font-family: 'BoldPixels', monospace;
+  font-weight: normal;
+  color: #ffffff;
+  font-size: 92px;
+  letter-spacing: 0;
+}
+
+h1 > strong {
+  color: #ffffff;
+}
+
+h1 .accent {
+  color: #fdfe89;
+}
+
+h1 .pink {
+  color: #ff5dcc;
+}
+
+h3, h4, h5, h6, strong {
+  font-family: 'BoldPixels', monospace;
+  font-weight: normal;
+  color: #fdfe89;
+}
+
+section::after {
+  font-family: 'Jersey15', sans-serif;
+  font-weight: normal;
+  color: #5efdf7;
+  z-index: 5;
+}
+
+a {
+  color: #5efdf7;
+}
+
+figure[style*="blur"] {
+  transform: scale(1.08);
+}
+
+section.statement h1 {
+  line-height: 1.15;
+}
+
+section.year h1 {
+  font-size: 280px;
+}
+
+section.title h1 {
+  margin-top: 78px;
+  line-height: 1.05;
+}
+
+.logo {
+  position: absolute;
+  left: 70px;
+  bottom: 70px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  image-rendering: pixelated;
+}
+
+section.about .logo {
+  left: auto;
+  right: 110px;
+  bottom: auto;
+  top: 210px;
+  width: 300px;
+  height: 300px;
+}
+
+.energy {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 240px;
+  margin-top: 60px;
+}
+
+.energy > div {
+  flex: 1;
+  position: relative;
+}
+
+.energy > .hi {
+  background: #8dd894;
+}
+
+.energy > .mid {
+  background: #fdfe89;
+}
+
+.energy > .lo {
+  background: #ff5dcc;
+}
+
+.energy > .can::before {
+  content: "CAN";
+  position: absolute;
+  top: -36px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #5efdf7;
+  font-size: 36px;
+}
+
+.energy-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  font-size: 36px;
+  color: #ffffff99;
+}
+
+.energy-stat > span {
+  color: #ff5dcc;
+}
+
+blockquote {
+  text-align: left;
+  font-weight: normal;
+}
+
+blockquote::after {
+  content: "";
+}
+
+section.quote blockquote {
+  padding: 0;
+}
+
+section.quote blockquote::before {
+  content: "";
+}
+
+section.quote blockquote > p:first-child {
+  font-family: 'BoldPixels', monospace;
+  font-size: 76px;
+  line-height: 1.15;
+  text-align: center;
+}
+
+section.quote blockquote > p:last-child {
+  font-size: 44px;
+  color: #5efdf7;
+  text-align: right;
+}
+
+.accent {
+  color: #fdfe89;
+}
+
+.pink {
+  color: #ff5dcc;
+}
+
+code {
+  background: #26252e;
+  color: #fdfe89;
+  border-radius: 0;
+  padding: 0.2em 0.5em;
+  font-family: 'Jersey15', sans-serif;
+}
+
+marp-pre {
+  background: #26252e;
+  border-radius: 0;
+  padding: 0.2em 0.5em;
+}
+
+marp-pre > code {
+  color: #ffffff;
+  font-size: 40px;
+}
+
+table tr > th {
+  background-color: #5f6ee7;
+  color: #ffffff;
+}
+
+section {
+  --tile: 40px;
+}
+
+.wall-floor,
+.wall-top,
+.wall {
+  position: absolute;
+  pointer-events: none;
+  image-rendering: pixelated;
+}
+
+.wall-floor {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--tile);
+  background: url('assets/img/mutagen/wall-strip.png') repeat-x 0 0 / calc(var(--tile) * 9) var(--tile);
+}
+
+.wall-top {
+  left: 0;
+  right: 0;
+  top: 0;
+  height: var(--tile);
+  background: url('assets/img/mutagen/wall-strip.png') repeat-x 0 0 / calc(var(--tile) * 9) var(--tile);
+}
+
+.wall {
+  background: url('assets/img/mutagen/wall.png') repeat 0 0 / var(--tile) var(--tile);
+}
+
+.sprite,
+.walker {
+  position: absolute;
+  width: var(--tile);
+  height: var(--tile);
+  pointer-events: none;
+  image-rendering: pixelated;
+  background-repeat: no-repeat;
+}
+
+.player-idle {
+  background-image: url('assets/img/mutagen/player-idle.png');
+  background-size: calc(var(--tile) * 3) var(--tile);
+  animation: frames-3 0.6s steps(3) infinite;
+}
+
+.walker {
+  --walk-start: 40px;
+  --walk-end: 1200px;
+  bottom: var(--tile);
+  background-image: url('assets/img/mutagen/player-run.png');
+  background-size: calc(var(--tile) * 4) var(--tile);
+  animation: frames-4 0.55s steps(4) infinite, patrol var(--walk-speed, 14s) linear infinite;
+}
+
+.portal-pink {
+  background-image: url('assets/img/mutagen/portal-pink.png');
+  background-size: calc(var(--tile) * 4) var(--tile);
+  animation: frames-4 0.65s steps(4) infinite;
+}
+
+.portal-red {
+  background-image: url('assets/img/mutagen/portal-red.png');
+  background-size: calc(var(--tile) * 4) var(--tile);
+  animation: frames-4 0.65s steps(4) infinite;
+}
+
+.mutagen-cyan {
+  background-image: url('assets/img/mutagen/mutagen-cyan.png');
+  background-size: calc(var(--tile) * 5) var(--tile);
+  animation: frames-5 0.8s steps(5) infinite;
+}
+
+.mutagen-green {
+  background-image: url('assets/img/mutagen/mutagen-green.png');
+  background-size: calc(var(--tile) * 5) var(--tile);
+  animation: frames-5 0.8s steps(5) infinite;
+}
+
+.token-yellow {
+  background-image: url('assets/img/mutagen/token-yellow.png');
+  background-size: calc(var(--tile) * 8) var(--tile);
+  animation: frames-8 0.9s steps(8) infinite;
+}
+
+.arch {
+  background-image: url('assets/img/mutagen/arch.png');
+  background-size: var(--tile) var(--tile);
+}
+
+@keyframes frames-3 {
+  from { background-position: 0 0; }
+  to { background-position: calc(var(--tile) * -3) 0; }
+}
+
+@keyframes frames-4 {
+  from { background-position: 0 0; }
+  to { background-position: calc(var(--tile) * -4) 0; }
+}
+
+@keyframes frames-5 {
+  from { background-position: 0 0; }
+  to { background-position: calc(var(--tile) * -5) 0; }
+}
+
+@keyframes frames-8 {
+  from { background-position: 0 0; }
+  to { background-position: calc(var(--tile) * -8) 0; }
+}
+
+@keyframes patrol {
+  0% { left: var(--walk-start); transform: scaleX(-1); }
+  49.9% { left: var(--walk-end); transform: scaleX(-1); }
+  50% { left: var(--walk-end); transform: scaleX(1); }
+  99.9% { left: var(--walk-start); transform: scaleX(1); }
+  100% { left: var(--walk-start); transform: scaleX(-1); }
+}

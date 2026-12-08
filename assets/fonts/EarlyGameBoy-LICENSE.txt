@@ -1,0 +1,8 @@
+Early GameBoy, version 1.0
+Copyright LDEJRuff 2012
+Built with FontStruct (http://fontstruct.com)
+
+Licensed under Creative Commons Attribution-ShareAlike 3.0.
+http://creativecommons.org/licenses/by-sa/3.0/
+
+Used by Mutagen (github.com/bitbrain/mutagen).

@@ -1,5 +1,5 @@
 {
     "markdown.marp.themes": [
-        "godot.css", "dash.css"
+        "godot.css", "dash.css", "mutagen.css"
     ]
 }
