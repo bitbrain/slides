@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")"
+
+if [ $# -ne 1 ]; then
+  echo "Usage: ./present <slides.md>" >&2
+  exit 1
+fi
+
+name="${1%.md}"
+
+if [ ! -f "$name.md" ]; then
+  echo "No such file: $name.md" >&2
+  exit 1
+fi
+
+marp "$name.md" --html --allow-local-files --theme-set ./*.css -o "$name.html"
+open "$name.html"

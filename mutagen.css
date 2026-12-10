@@ -1068,8 +1068,29 @@ section.rested .energy-stat > span {
 }
 
 .qr-links img {
-  width: 360px;
-  height: 360px;
+  width: 300px;
+  height: 300px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  margin-top: 36px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #ddd7e8;
+  font-size: 34px;
+  text-decoration: none;
+}
+
+.social-links img {
+  height: 40px;
+  image-rendering: pixelated;
 }
 
 @keyframes sp-frames {
