@@ -5,6 +5,7 @@ A collection of conference slides by bitbrain.
 ## Downloads
 
 - [GodotCon 2023](/godotcon2023.pdf)
+- [Good Game Dev Club 2026](/ggdc2026.pdf)
 
 ## Build slides locally
 
