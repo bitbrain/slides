@@ -714,6 +714,36 @@ section.ggdc.mechanic h1 {
   animation: portal-exit 4s linear infinite;
 }
 
+.s-goal .goal-loop,
+.s-goal .goal-arch {
+  --h: var(--t);
+  position: absolute;
+  bottom: var(--t);
+  left: 900px;
+  width: var(--t);
+  height: var(--t);
+  image-rendering: pixelated;
+  background-repeat: no-repeat;
+}
+
+.s-goal .goal-loop {
+  background-image: url('assets/img/mutagen/pk-gate-loop.png');
+  background-size: calc(var(--t) * 12) calc(var(--t) * 12);
+  animation: gate-loop 2s steps(12) infinite, rainbow-rows 1.14s steps(12) infinite;
+}
+
+.s-goal .goal-arch {
+  background: url('assets/img/mutagen/pk-gate-arch.png') 0 0 / var(--t) var(--t);
+}
+
+.s-goal .mover {
+  animation: goal-walk 4s linear infinite;
+}
+
+section.mechanic .scene + .side-text {
+  margin-top: 28px;
+}
+
 section.mechanic:not(.bespoke-marp-active *) .scene * {
   animation: none !important;
 }
@@ -1120,6 +1150,12 @@ section.rested .energy-stat > span {
   0%, 44.99% { left: 760px; opacity: 0; }
   45% { left: 760px; opacity: 1; }
   75%, 100% { left: 1000px; opacity: 1; }
+}
+
+@keyframes goal-walk {
+  0% { left: 40px; opacity: 1; }
+  70% { left: 900px; opacity: 1; }
+  70.01%, 100% { left: 900px; opacity: 0; }
 }
 
 @keyframes pickup-walk {
