@@ -108,15 +108,6 @@ section.title h1 {
   image-rendering: pixelated;
 }
 
-section.about .logo {
-  left: auto;
-  right: 110px;
-  bottom: auto;
-  top: 210px;
-  width: 300px;
-  height: 300px;
-}
-
 .energy {
   display: flex;
   align-items: flex-end;
@@ -171,27 +162,6 @@ blockquote {
 
 blockquote::after {
   content: "";
-}
-
-section.quote blockquote {
-  padding: 0;
-}
-
-section.quote blockquote::before {
-  content: "";
-}
-
-section.quote blockquote > p:first-child {
-  font-family: 'BoldPixels', monospace;
-  font-size: 76px;
-  line-height: 1.15;
-  text-align: center;
-}
-
-section.quote blockquote > p:last-child {
-  font-size: 44px;
-  color: #5efdf7;
-  text-align: right;
 }
 
 .accent {
@@ -307,12 +277,6 @@ section {
   animation: frames-5 0.8s steps(5) infinite;
 }
 
-.token-yellow {
-  background-image: url('assets/img/mutagen/token-yellow.png');
-  background-size: calc(var(--tile) * 8) var(--tile);
-  animation: frames-8 0.9s steps(8) infinite;
-}
-
 .arch {
   background-image: url('assets/img/mutagen/arch.png');
   background-size: var(--tile) var(--tile);
@@ -406,7 +370,6 @@ section.ggdc.cover h1 {
 }
 
 section.ggdc.addons,
-section.ggdc.gwj,
 section.ggdc.qr-slide,
 section.ggdc.guide {
   align-items: center;
@@ -560,17 +523,6 @@ section.controls .side-text {
   color: #fdfe89;
   font-size: 66px;
   line-height: 1.25;
-}
-
-.gwj-logo {
-  height: 440px;
-}
-
-.gwj-number {
-  margin: 18px 0 0;
-  color: #f0654d;
-  font-family: 'BoldPixels', monospace;
-  font-size: 80px;
 }
 
 section.ggdc.jam h1 {
@@ -777,17 +729,6 @@ section.footage video {
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-
-.game-label {
-  position: absolute;
-  top: 36px;
-  left: 48px;
-  text-shadow: 0 4px 6px #191820;
-}
-
-section.ggdc .game-label h1 {
-  font-size: 64px;
 }
 
 section.ggdc.design-doc {
@@ -998,11 +939,6 @@ section.ggdc.shard h1 {
   height: 80px;
   background: url('assets/img/mutagen/wall-strip.png') repeat-x 0 0 / 720px 80px;
   image-rendering: pixelated;
-}
-
-.pickup-caption {
-  margin: 12px 0 0;
-  font-size: 40px;
 }
 
 section.shard:not(.bespoke-marp-active *) .pickup-stage * {
