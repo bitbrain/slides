@@ -450,6 +450,13 @@ section.statement.colours h1 {
   font-size: 180px;
 }
 
+section.mutagen-logo img {
+  display: block;
+  width: 880px;
+  margin: 0 auto;
+  image-rendering: pixelated;
+}
+
 section.theme-reveal p {
   margin: 0;
   color: #5efdf7;
